@@ -1,0 +1,66 @@
+.custom-dropdown {
+	position: relative;
+	width: 200px;
+	font-family: Arial, sans-serif;
+	outline: none;
+}
+
+.custom-dropdown-selected {
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	background-color: #4caf50;
+	/* Set a default background color */
+	color: white;
+	/* Set the text color to white */
+	cursor: pointer;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.custom-dropdown-selected:hover {
+	background-color: #45a049;
+	/* Slightly darker green on hover */
+}
+
+.custom-dropdown-arrow {
+	margin-left: 10px;
+	transition: transform 0.3s ease;
+}
+
+.custom-dropdown-arrow.open {
+	transform: rotate(180deg);
+}
+
+.custom-dropdown-options {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	background-color: #fff;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+	z-index: 1000;
+	max-height: 200px;
+	overflow-y: auto;
+}
+
+.custom-dropdown-option {
+	padding: 10px;
+	cursor: pointer;
+	transition: background-color 0.2s ease;
+	color: #333;
+	/* Ensure the text color is visible */
+}
+
+.custom-dropdown-option:hover,
+.custom-dropdown-option.focused {
+	background-color: #f0f0f0;
+}
+
+.custom-dropdown-option.selected {
+	background-color: #e0e0e0;
+	font-weight: bold;
+}
